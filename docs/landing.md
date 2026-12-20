@@ -4,6 +4,21 @@
 
 Demo: ver enlace en la parte superior del README. La demo es estática y honesta: el control plane MVP corre local en memoria; no hay backend alojado ni checkout activo todavía.
 
+## Capturas de la demo
+
+[Ver la demo estática](https://zarzmra.github.io/skillshub-mvp/demo/)
+
+### Escritorio (1440 × 900)
+
+![Portada de SkillsHub en escritorio con los pasos de instalación local y la lista de skills de ejemplo](./images/landing-1440x900.png)
+
+<details>
+<summary>Ver la captura móvil (390 × 844)</summary>
+
+![Portada de SkillsHub en una ventana de 390 píxeles de ancho con el enlace al código y los comandos de instalación](./images/landing-390x844.png)
+
+</details>
+
 ## Gratis vs Pro/Cloud
 
 |  | Gratis | Pro/Cloud |
